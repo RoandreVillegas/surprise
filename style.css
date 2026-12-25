@@ -86,7 +86,7 @@ p {
     display: block;
     width: 240px;
     height: 150px;
-    margin: 100px auto 0;
+    margin: 45px auto 0;
     background: #d6bfa0;
     border: none;
     border-radius: 4px;
@@ -259,6 +259,7 @@ p {
     font-size: clamp(3.5rem, 12vw, 7rem);
     font-weight: 400;
     color: #fff3db;
+    line-height: 1.2;
 
     text-shadow:
         0 0 10px rgba(255, 218, 150, 0.4),
@@ -349,12 +350,19 @@ p {
 
 .greeting h1 {
     animation: reveal 2s ease-out 0.8s both;
+    line-height: 1.2;
 }
 
 .greeting > p:not(.hint) {
     animation: reveal 1.5s ease-out 2.5s both;
+    margin-top: 8px;
 }
 
+.greeting > .hint {
+    margin-top: 12px;
+    font-size: 1rem;
+    opacity: 0.85;
+}
 .envelope:not(.open) {
     animation:
         reveal 1.2s ease-out 3.5s both,
@@ -417,4 +425,9 @@ p {
     border: 1.5px solid #b89a62;
     padding: 28px 20px;
     border-radius: 2px;
+}
+
+.envelope.has-opened:not(.open) {
+    opacity: 1;
+    animation: float 3s ease-in-out infinite;
 }

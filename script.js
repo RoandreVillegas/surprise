@@ -25,7 +25,7 @@ const closeButton = document.getElementById("closeLetter");
 envelope.addEventListener("click", () => {
     if (envelope.classList.contains("open")) return;
 
-    envelope.classList.add("open");
+    envelope.classList.add("open", "has-opened");
     envelope.setAttribute("aria-expanded", "true");
     hint.textContent = "";
 
