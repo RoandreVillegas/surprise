@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="A little something for you ♡">
+    <meta property="og:description" content="Merry Christmas!">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://RoandreVilegas.github.io/christmas/assets/preview.jpg">
+    <!--<meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630"> -->
+    <meta property="og:url" content="https://RoandreVillegas.github.io/surprise/">
+    <meta name="theme-color" content="#14251f">
+    <title>Merry Christmas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="hero">
+        <div id="snow-container" aria-hidden="true"></div>
+        <div class="greeting">
+            <h1>Merry Christmas</h1>
+            <p>I made a little something for you.</p>
+            <button class="envelope" id="envelope" aria-label="Open Christmas card" aria-expanded="false">
+                <div class="letter">
+                   <h2>--------------------------</h2>
+                    <p>-------------------------</p>
+                </div>
+                <div class="pocket"></div>
+                <div class="flap"></div>
+                <div class="seal">♥</div>
+            </button>
+            <p class="hint">Tap to open</p>
+        </div>
+    </main>
+<div class="letter-overlay" id="letterOverlay" aria-hidden="true" inert>
+    <article class="expanded-letter" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+        <div class="letter-content">
+            <button class="close-letter" id="closeLetter" aria-label="Close letter">&times;</button>
+            <h2 id="letterTitle">Merry Christmas</h2>
+            <div class="letter-divider"></div>
+
+            <p>Dear Emily,</p>
+
+            <p>I wanted to do something special for you. I hope your family has a fun and wonderful day. As for you, I hope your day is filled with Christmas joy, fun, laughter, and quality time with your family. You deserve the best day.</p>
+
+            <p>Thank you for everything you’ve done, for the smiles you put on my face, the yaps you have with me, and for making my days a little bit sweeter.</p>
+
+            <p>I miss you so much and I’m counting the days till I can see you again. This was 1000% worth the effort, and I'm hoping it puts even the tiniest smile on your face.</p>
+
+            <p>I'm forever grateful for having you in my life, and I hope you realize how special you are.</p>
+
+            <p class="signature">From me to you,<br>Hippo</p>
+
+            <span class="letter-heart">♥</span>
+        </div>
+    </article>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
